@@ -1,0 +1,364 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans Kannada", "Segoe UI", Arial, sans-serif;
+  color: #263449;
+  line-height: 1.7;
+}
+
+.header {
+  background: white;
+  padding: 14px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px #00000012;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  background: #087c58;
+  color: white;
+  font-weight: bold;
+  padding: 13px;
+  border-radius: 12px;
+}
+
+.brand h2 {
+  color: #075b44;
+  font-size: 18px;
+}
+
+.brand p {
+  font-size: 12px;
+  color: #64748b;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #263449;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #079568;
+}
+
+.lang-btn, .menu-btn {
+  border: none;
+  background: #087c58;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.menu-btn {
+  display: none;
+}
+
+.notice {
+  padding: 10px;
+  text-align: center;
+  color: white;
+  background: #075b44;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 480px;
+  background:
+    linear-gradient(90deg, #062e28dd, #062e2850),
+    url("images/school.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  color: white;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.welcome {
+  color: #b5f3ce;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  line-height: 1.35;
+  margin: 18px 0;
+}
+
+.hero-content p {
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.primary {
+  background: #0a9a69;
+  color: white;
+}
+
+.secondary {
+  background: white;
+  color: #075b44;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  padding: 35px 5%;
+  background: #f0f8f4;
+}
+
+.stats h2 {
+  color: #087c58;
+  font-size: 28px;
+}
+
+.section {
+  padding: 65px 7%;
+}
+
+.light {
+  background: #f5f9f7;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading span {
+  color: #0a9a69;
+  font-weight: bold;
+}
+
+.section-heading h2 {
+  color: #075b44;
+  font-size: 30px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.about-grid img {
+  width: 100%;
+  border-radius: 14px;
+}
+
+.about-grid h3 {
+  color: #087c58;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.about-grid p {
+  margin-bottom: 15px;
+}
+
+.facility-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.facility {
+  background: white;
+  padding: 28px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #0000000b;
+  transition: .3s;
+}
+
+.facility:hover {
+  transform: translateY(-5px);
+}
+
+.facility div {
+  font-size: 40px;
+}
+
+.facility h3 {
+  color: #087c58;
+  margin: 10px 0;
+}
+
+.admission-box {
+  background: #075b44;
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+  border-radius: 15px;
+}
+
+.admission-box h2 {
+  font-size: 32px;
+  margin: 10px;
+}
+
+.admission-box p {
+  margin-bottom: 22px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.contact-box {
+  text-align: center;
+  background: #f0f8f4;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.contact-box h3 {
+  color: #075b44;
+  margin-bottom: 10px;
+}
+
+footer {
+  text-align: center;
+  background: #063d32;
+  color: white;
+  padding: 30px 15px;
+}
+
+footer h3 {
+  margin-bottom: 8px;
+}
+
+footer p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+@media(max-width: 900px) {
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+}
+
+@media(max-width: 700px) {
+  .header {
+    flex-wrap: wrap;
+  }
+
+  .brand h2 {
+    font-size: 14px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding: 15px 0;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  nav a {
+    font-size: 15px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding: 40px 6%;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+  }
+
+  .stats {
+    gap: 10px;
+  }
+
+  .stats h2 {
+    font-size: 20px;
+  }
+
+  .section {
+    padding: 45px 5%;
+  }
+
+  .about-grid,
+  .facility-grid,
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery img {
+    height: 230px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+}
