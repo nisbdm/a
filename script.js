@@ -1,0 +1,25 @@
+
+let currentLanguage = "kn";
+
+function changeLanguage() {
+  currentLanguage = currentLanguage === "kn" ? "en" : "kn";
+
+  document.documentElement.lang = currentLanguage;
+
+  document.querySelectorAll("[data-en]").forEach(element => {
+    element.textContent = element.dataset[currentLanguage];
+  });
+
+  document.querySelector(".lang-btn").textContent =
+    currentLanguage === "kn" ? "English" : "ಕನ್ನಡ";
+}
+
+function toggleMenu() {
+  document.getElementById("nav").classList.toggle("show");
+}
+
+document.querySelectorAll("#nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("nav").classList.remove("show");
+  });
+});
